@@ -1,0 +1,64 @@
+title: "[Show and tell]: "
+labels:
+  - show-and-tell
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share something useful you created, tested, learned, or improved with Auto Skill Forge.
+
+  - type: dropdown
+    id: share-type
+    attributes:
+      label: What are you sharing?
+      options:
+        - A new skill
+        - A skill adaptation
+        - A completed workflow
+        - A user result
+        - A tutorial or discovery
+        - A community experiment
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: title
+    attributes:
+      label: Project or skill name
+      description: What should people call or identify this work?
+      placeholder: "Example: Weekly Customer Follow-Up"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What did you create or discover?
+      description: Explain what it does and why it is useful.
+      placeholder: "Describe the work in plain language."
+    validations:
+      required: true
+
+  - type: textarea
+    id: result
+    attributes:
+      label: Result
+      description: What happened when you used or tested it?
+      placeholder: "Describe the outcome and include evidence or links when available."
+
+  - type: textarea
+    id: links
+    attributes:
+      label: Links and resources
+      description: Add links to the skill, documentation, screenshots, or related discussions.
+
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety and privacy checklist
+      options:
+        - label: I removed passwords, access tokens, private values, and confidential information.
+          required: true
+        - label: I have permission to share the included material and links.
+          required: true

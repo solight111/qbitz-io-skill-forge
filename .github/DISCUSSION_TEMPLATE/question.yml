@@ -1,0 +1,40 @@
+title: "[Question]: "
+labels:
+  - question
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ask questions about creating, sharing, installing, configuring, or improving Auto Skill Forge.
+        For confirmed bugs, use the bug report issue template.
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What would you like help with?
+      placeholder: "State the question clearly."
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: What have you tried, and what happened?
+      placeholder: "Include relevant steps, versions, sanitized errors, or links."
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Desired outcome
+      description: What result are you trying to achieve?
+      placeholder: "Describe the result you want."
+
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety check
+      options:
+        - label: I removed passwords, access tokens, private values, and confidential information.
+          required: true

@@ -1,0 +1,34 @@
+title: "[Announcement]: "
+labels:
+  - announcement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this category for official project, release, community, or event announcements.
+
+  - type: textarea
+    id: announcement
+    attributes:
+      label: Announcement
+      description: What should the community know?
+      placeholder: "Write the announcement clearly and include relevant dates or links."
+    validations:
+      required: true
+
+  - type: textarea
+    id: action
+    attributes:
+      label: Community action
+      description: What should community members do next?
+      placeholder: "Explain how people can participate, respond, test, or learn more."
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Publication checklist
+      options:
+        - label: I have removed private information and credentials.
+          required: true
+        - label: Links and dates have been checked.
+          required: true

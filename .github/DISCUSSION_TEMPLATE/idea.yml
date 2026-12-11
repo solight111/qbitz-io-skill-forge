@@ -1,0 +1,41 @@
+title: "[Idea]: "
+labels:
+  - idea
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this category to explore possibilities before they become formal feature requests.
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+      description: What idea would you like the community to explore?
+      placeholder: "Describe the idea and why it might be useful."
+    validations:
+      required: true
+
+  - type: textarea
+    id: opportunity
+    attributes:
+      label: Opportunity
+      description: What user or community opportunity does this create?
+      placeholder: "Describe who could benefit and what might improve."
+
+  - type: textarea
+    id: discussion
+    attributes:
+      label: Questions for the community
+      description: What would you like others to discuss or challenge?
+      placeholder: "List the questions or tradeoffs you want to explore."
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Submission checklist
+      options:
+        - label: I searched existing discussions for a duplicate.
+          required: true
+        - label: I have removed private information and credentials.
+          required: true
