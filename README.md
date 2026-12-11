@@ -1,4 +1,4 @@
-# Skill Forge
+# Auto Skill Forge
 
 [![Qbitz Auto Skills License](./assets/qbitz-auto-skills-license-badge.svg)](./LICENSE.md)
 
