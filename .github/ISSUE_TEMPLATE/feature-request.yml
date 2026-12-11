@@ -1,0 +1,69 @@
+name: Feature request
+description: Suggest an improvement for Auto or the Skill Forge community
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: input
+    id: feature-summary
+    attributes:
+      label: Feature summary
+      description: What would you like to add or improve?
+      placeholder: "Example: Add skill version checking during installation"
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+      description: What problem would this solve, or what opportunity would it create?
+      placeholder: "Describe the user need or community opportunity."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: Proposed solution
+      description: How do you think it should work?
+      placeholder: "Describe the proposed behavior."
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: What other approaches or workarounds have you considered?
+      placeholder: "Describe alternatives or current workarounds."
+
+  - type: dropdown
+    id: audience
+    attributes:
+      label: Primary audience
+      options:
+        - Skill creator
+        - Skill recipient
+        - Contributor
+        - Maintainer
+        - Business user
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting evidence
+      description: Add examples, screenshots, links, or relevant discussion.
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Submission checklist
+      options:
+        - label: I searched existing issues for a similar request.
+          required: true
+        - label: This request is focused on a specific improvement.
+          required: true

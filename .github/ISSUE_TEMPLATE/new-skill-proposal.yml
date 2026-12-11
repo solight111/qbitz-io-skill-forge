@@ -1,0 +1,82 @@
+name: New skill proposal
+description: Propose a new skill for the Auto community
+title: "[Skill proposal]: "
+labels:
+  - skill-proposal
+body:
+  - type: input
+    id: skill-name
+    attributes:
+      label: Proposed skill name
+      description: What should the skill be called?
+      placeholder: "Example: Monthly Customer Follow-Up"
+    validations:
+      required: true
+
+  - type: textarea
+    id: purpose
+    attributes:
+      label: Skill purpose
+      description: What useful outcome would this skill produce?
+      placeholder: "Describe the workflow and the problem it solves."
+    validations:
+      required: true
+
+  - type: textarea
+    id: audience
+    attributes:
+      label: Intended users
+      description: Who would use this skill?
+      placeholder: "Describe the intended Auto users."
+    validations:
+      required: true
+
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Workflow description
+      description: Describe the steps the skill should perform.
+      placeholder: "List the expected workflow from beginning to end."
+    validations:
+      required: true
+
+  - type: textarea
+    id: tools
+    attributes:
+      label: Required tools and connections
+      description: What services, accounts, or permissions would it need?
+      placeholder: "Example: Gmail, Google Drive, Google Calendar"
+
+  - type: textarea
+    id: inputs
+    attributes:
+      label: Required inputs
+      description: What information must the user provide?
+      placeholder: "List required values, files, decisions, or setup information."
+
+  - type: textarea
+    id: completion
+    attributes:
+      label: Completion criteria
+      description: How will users know the skill worked successfully?
+      placeholder: "Describe the verifiable result."
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Examples or supporting evidence
+      description: Add examples, documentation, screenshots, or related discussions.
+
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety and privacy checklist
+      options:
+        - label: I have not included passwords, access tokens, or private values.
+          required: true
+        - label: I have considered the permissions and data this skill would require.
+          required: true
+        - label: I searched existing skills and proposals for duplicates.
+          required: true

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question
+    url: https://github.com/qbitz-io/skill-forge/discussions/categories/q-a
+    about: Ask questions in Discussions instead of opening an issue.
+  - name: Share an idea
+    url: https://github.com/qbitz-io/skill-forge/discussions/categories/ideas
+    about: Discuss ideas and possibilities with the community.
+  - name: Report a security vulnerability
+    url: https://github.com/qbitz-io/skill-forge/security/advisories/new
+    about: Please report security vulnerabilities privately.

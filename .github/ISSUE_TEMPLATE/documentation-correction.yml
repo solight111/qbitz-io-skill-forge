@@ -1,0 +1,63 @@
+name: Documentation correction
+description: Report inaccurate, unclear, or missing documentation
+title: "[Docs]: "
+labels:
+  - documentation
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Documentation location
+      description: Provide the file path, page, or link.
+      placeholder: "Example: README.md or https://github.com/qbitz-io/skill-forge/wiki/..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: correction-type
+    attributes:
+      label: Correction type
+      options:
+        - Incorrect information
+        - Missing information
+        - Unclear explanation
+        - Broken link
+        - Typographical error
+        - Outdated information
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: current-content
+    attributes:
+      label: Current content
+      description: Quote or describe the relevant section.
+      placeholder: "Paste a short excerpt or describe where the issue appears."
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggested-change
+    attributes:
+      label: Suggested correction
+      description: What should the documentation say instead?
+      placeholder: "Provide corrected wording or a clear explanation."
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting evidence
+      description: Add links, examples, screenshots, or other supporting information.
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Submission checklist
+      options:
+        - label: I searched existing issues and discussions for a duplicate.
+          required: true
+        - label: I have removed private information and credentials.
+          required: true

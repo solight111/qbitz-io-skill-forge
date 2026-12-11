@@ -1,0 +1,99 @@
+name: Bug report
+description: Report a problem with an Auto skill or the Skill Forge repository
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a problem. Please provide enough detail for someone to reproduce, investigate, and resolve it.
+
+  - type: input
+    id: skill-name
+    attributes:
+      label: Skill name
+      description: Which skill is affected?
+      placeholder: "Example: CEO Assistant Monthly Work Cycle"
+    validations:
+      required: true
+
+  - type: input
+    id: skill-version
+    attributes:
+      label: Skill version or commit
+      description: Provide the version, release, tag, or commit if known.
+      placeholder: "Example: v1.0.0 or commit SHA"
+
+  - type: dropdown
+    id: problem-type
+    attributes:
+      label: Problem type
+      options:
+        - Skill does not install
+        - Skill does not configure
+        - Required connection fails
+        - Skill does not run
+        - Skill produces an incorrect result
+        - Permission or privacy concern
+        - Documentation is incorrect
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+      placeholder: Describe the intended behavior.
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      placeholder: Describe the actual result, including any error message.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the exact steps that cause the problem.
+      placeholder: |
+        1. Open the skill in Auto
+        2. Approve the required connection
+        3. Run the skill
+        4. Observe the error
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include relevant Auto version, device, operating system, and connected services.
+      placeholder: |
+        Auto version:
+        Device:
+        Operating system:
+        Connected services:
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Add screenshots, logs, links, or a sanitized result. Do not include passwords, access tokens, private values, or confidential data.
+      placeholder: Paste sanitized evidence here.
+
+  - type: checkboxes
+    id: safety-check
+    attributes:
+      label: Safety check
+      options:
+        - label: I have removed passwords, access tokens, private values, and confidential information.
+          required: true
+        - label: I have searched existing issues and did not find a matching report.
+          required: true
